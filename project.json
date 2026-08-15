@@ -1,0 +1,8 @@
+{
+  "category": "ml",
+  "name": "air-quality-health-risk-classifier",
+  "title": "Air Quality Health Risk Classifier",
+  "description": "Classifies air quality health risk from pollutant measurements.",
+  "stack": "Python, scikit-learn, pandas, Gradio",
+  "kind": "python"
+}
